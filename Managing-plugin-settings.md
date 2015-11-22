@@ -4,3 +4,6 @@ Although the WebHook room for this integration plugin is only one and notificati
 
 ![Example of the Notifier Rule setup](https://github.com/it-committed/glip-notificator/blob/master/doc/Notification%20Rules%20Example.png)
 
+The settings for the Templates are located at the Administration -> GlipNotificator page:
+
+![Settings Example](https://github.com/it-committed/glip-notificator/blob/master/doc/SettingsExample.png)
