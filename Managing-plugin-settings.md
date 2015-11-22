@@ -12,4 +12,4 @@ The empty text areas mean that even if those event properly configured at the No
 
 This plugin is using [Freemarker](http://freemarker.incubator.apache.org) java template which is used in the TeamCity itself. So, theoretically anyone can use all template engine power. 
 
-To see the variables available for the notification templates, you ca check this class.
+To see the variables available for the notification templates, you can check this [class](https://github.com/it-committed/glip-notificator/blob/master/src/main/java/com/it/committed/tc/glip/notification/template/TemplateModel.java).
